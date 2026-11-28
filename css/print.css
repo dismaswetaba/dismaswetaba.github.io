@@ -1,0 +1,191 @@
+/* =========================================
+   PRINT STYLESHEET
+========================================= */
+
+@media print {
+
+    /* General page settings */
+
+    * {
+        color: #000000 !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        font-size: 11pt;
+        line-height: 1.5;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+
+    /* Hide unnecessary interactive elements */
+
+    .header,
+    .menu-toggle,
+    .nav-menu,
+    .hero-buttons,
+    .hero-social-links,
+    .contact-social-links,
+    .floating-whatsapp,
+    .footer-links,
+    .video-container,
+    .project-actions {
+        display: none !important;
+    }
+
+
+    /* Section formatting */
+
+    .section {
+        padding: 20px 0;
+        page-break-inside: avoid;
+    }
+
+    .section-heading {
+        margin-bottom: 20px;
+        text-align: left;
+    }
+
+    .section-heading h2 {
+        font-size: 20pt;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-content {
+        display: block;
+    }
+
+    .hero-text h1 {
+        font-size: 26pt;
+    }
+
+    .hero-image {
+        margin-top: 15px;
+    }
+
+    .profile-image {
+        max-width: 180px;
+        border: none;
+    }
+
+
+    /* About */
+
+    .about-content {
+        display: block;
+    }
+
+    .about-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    /* Skills */
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .skill-card {
+        border: 1px solid #999999;
+        padding: 12px;
+        break-inside: avoid;
+    }
+
+
+    /* Projects */
+
+    .projects-grid {
+        display: block;
+    }
+
+    .project-card {
+        display: block;
+        border: 1px solid #999999;
+        margin-bottom: 15px;
+        break-inside: avoid;
+    }
+
+    .project-image {
+        display: none;
+    }
+
+    .project-info {
+        padding: 15px;
+    }
+
+
+    /* Education */
+
+    .education-card {
+        border-left: 3px solid #000000;
+        padding: 15px;
+        margin-bottom: 15px;
+        break-inside: avoid;
+    }
+
+
+    /* Contact */
+
+    .contact-content {
+        display: block;
+    }
+
+    .contact-item {
+        border: none;
+        padding: 8px 0;
+        text-align: left;
+    }
+
+    .contact-icon {
+        display: none;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 20px 0;
+        border-top: 1px solid #000000;
+    }
+
+    .copyright {
+        border-top: none;
+    }
+
+
+    /* Prevent unwanted page breaks */
+
+    h1,
+    h2,
+    h3 {
+        page-break-after: avoid;
+    }
+
+    p,
+    li {
+        orphans: 3;
+        widows: 3;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+}
