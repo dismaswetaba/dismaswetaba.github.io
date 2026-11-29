@@ -1,0 +1,9 @@
+# Dismas Wetaba
+
+> Dismas Wetaba is a computer science student at Meru University, Kenya, building web and backend software projects with Python, Flask and JavaScript.
+
+## Main pages
+- [Portfolio home](https://dismaswetaba.github.io/): About, skills, projects and contact details
+
+## Links
+- [GitHub profile](https://github.com/dismaswetaba): Source code of projects
