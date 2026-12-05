@@ -54,8 +54,8 @@ const portfolioData = {
             technologies: ["Python", "Flask", "PostgreSQL", "Git", "CSS3", "HTML5", "JavaScript"],
             image: "assets/images/projects/zahanatipulse.png",
             imageAlt: "ZahanatiPulse project screenshot",
-            link: "https://github.com/dismaswetaba",
-            linkText: "View Project Repository",
+            link: "https://zahanatipulse.onrender.com",
+            linkText: "View Live Project",
             cv: true,
             cvSummary:
                 "Team healthcare web app covering patient management, authentication, " +
@@ -71,7 +71,7 @@ const portfolioData = {
             image: "assets/images/projects/shop-receipt-system.png",
             imageAlt: "Shop Receipt System screenshot",
             link: "https://github.com/dismaswetaba/shop-receipt-system",
-            linkText: "View Repository and Source Code",
+            linkText: "View Repository",
             cv: true,
             cvSummary: "Python application that automates shop receipt generation."
         },
