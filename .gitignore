@@ -1,4 +1,6 @@
 .env
 venv
-/venv
+.venv/
 .vscode
+__pycache__/
+__pytestcache__/
