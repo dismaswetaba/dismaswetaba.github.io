@@ -4,98 +4,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO and website information -->
-    <meta name="author" content="Dismas Wetaba">
-    <meta name="description"
-        content="The personal portfolio of Dismas Wetaba, a Computer Science student interested in software development, backend engineering and distributed systems.">
-    <meta name="keywords"
-        content="Dismas Wetaba, Computer Science, Python, HTML, CSS, Backend Development, Software Engineering">
-
     <meta name="theme-color" content="#102a43">
 
-    <title>Dismas Wetaba | Web &amp; Software Engineer in Kenya</title>
-
-    <meta name="description" content="Dismas Wetaba is a computer science student at Meru University, Kenya, building web and backend software projects with Python, JavaScript and Flask.">
+    <title>Dismas Wetaba | Junior Backend &amp; Web Developer in Kenya (Python, FastAPI)</title>
+    <meta name="description" content="Dismas Wetaba is a Computer Science student and junior backend & web developer in Kenya. He builds Python/FastAPI backends, PostgreSQL systems, and responsive websites. Portfolio showcasing projects in FastAPI, Flask, and PostgreSQL.">
+    <meta name="author" content="Dismas Wetaba">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="keywords" content="Dismas Wetaba, junior backend developer Kenya, Python developer, FastAPI developer, Flask developer, PostgreSQL, web developer Kenya, remote software developer, junior software engineer, Meru University computer science">
+    <meta name="google-site-verification" content="jByCZjXKcMCZrXJi8QnA4oHCQrRqmuahsDc0HQv2fjs">
+    <meta name="format-detection" content="telephone=no">
 
     <link rel="canonical" href="https://dismaswetaba.github.io/">
+    <link rel="alternate" hreflang="en" href="https://dismaswetaba.github.io/">
+    <link rel="alternate" hreflang="x-default" href="https://dismaswetaba.github.io/">
 
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-    <meta name="author" content="Dismas Wetaba">
-    <meta name="google-site-verification" content="jByCZjXKcMCZrXJi8QnA4oHCQrRqmuahsDc0HQv2fjs" />
-
-
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Dismas Wetaba">
-    <meta property="og:title" content="Dismas Wetaba | Web &amp; Software Developer in Kenya">
-    <meta property="og:description" content="Computer science student at Meru University, Kenya, building web and backend software projects.">
+    <meta property="og:locale" content="en_KE">
+    <meta property="og:title" content="Dismas Wetaba | Junior Backend &amp; Web Developer (Python, FastAPI)">
+    <meta property="og:description" content="Computer Science student building Python backends, PostgreSQL systems, and responsive web apps. Explore my projects, skills, and experience.">
     <meta property="og:url" content="https://dismaswetaba.github.io/">
     <meta property="og:image" content="https://dismaswetaba.github.io/og-image.jpg">
+    <meta property="og:image:alt" content="Portfolio preview for Dismas Wetaba, junior backend and web developer">
+
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dismas Wetaba | Junior Backend &amp; Web Developer">
+    <meta name="twitter:description" content="Python/FastAPI backend developer in Kenya building reliable web systems. View projects, skills, and contact details.">
+    <meta name="twitter:image" content="https://dismaswetaba.github.io/og-image.jpg">
 
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@graph": [
-        {
-        "@type": "WebSite",
-        "@id": "https://dismaswetaba.github.io/#website",
-        "url": "https://dismaswetaba.github.io/",
-        "name": "Dismas Wetaba",
-        "inLanguage": "en"
-        },
-        {
-        "@type": "Person",
-        "@id": "https://dismaswetaba.github.io/#person",
-        "name": "Dismas Wetaba",
-        "url": "https://dismaswetaba.github.io/",
-        "jobTitle": "Web and Software Developer",
-        "description": "Computer science student at Meru University, Kenya, building web and backend software projects.",
-        "alumniOf": {
-            "@type": "CollegeOrUniversity",
-            "name": "Meru University of Science and Technology"
-        },
-        "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "KE"
-        },
-        "knowsAbout": ["Web development", "Software development", "Python", "JavaScript", "Backend development", "Distributed systems"],
-        "sameAs": [
-            "https://github.com/dismaswetaba"
-        ]
-        }
-    ]
-    }
-    </script>
+    <!-- Performance: fonts & critical assets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"></noscript>
+    <link rel="preload" as="image" href="assets/images/profile.jpg" fetchpriority="high">
 
-    <!-- Favicon -->
     <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/print.css" media="print">
-    <!-- Scripts-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
-    <script src="js/download.js" defer></script>
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://dismaswetaba.github.io/#website",
+          "url": "https://dismaswetaba.github.io/",
+          "name": "Dismas Wetaba",
+          "description": "Portfolio of Dismas Wetaba, a junior backend and web developer in Kenya.",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://dismaswetaba.github.io/#person" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://dismaswetaba.github.io/#webpage",
+          "url": "https://dismaswetaba.github.io/",
+          "name": "Dismas Wetaba | Junior Backend & Web Developer in Kenya (Python, FastAPI)",
+          "isPartOf": { "@id": "https://dismaswetaba.github.io/#website" },
+          "about": { "@id": "https://dismaswetaba.github.io/#person" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://dismaswetaba.github.io/og-image.jpg"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://dismaswetaba.github.io/#person",
+          "name": "Dismas Wetaba",
+          "url": "https://dismaswetaba.github.io/",
+          "image": "https://dismaswetaba.github.io/assets/images/profile.jpg",
+          "jobTitle": "Junior Backend & Web Developer",
+          "description": "Computer Science student building Python backend services, PostgreSQL schemas, and responsive web applications.",
+          "email": "mailto:dismaswetaba76@gmail.com",
+          "telephone": "+254704993601",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "KE"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Meru University of Science and Technology"
+          },
+          "knowsAbout": [
+            "Python", "FastAPI", "Flask", "PostgreSQL", "SQLAlchemy", "REST APIs",
+            "Backend development", "Web development", "Linux", "Git", "Data integrity", "Security"
+          ],
+          "sameAs": [
+            "https://github.com/dismaswetaba",
+            "https://www.linkedin.com/in/dismas-wetaba-399737439"
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Scripts (deferred for faster loading) -->
     <script src="js/main.js" defer></script>
 </head>
 
 <body>
 
+    <!-- Slim scrolling top bar -->
+    <div class="top-marquee" role="region" aria-label="Dismas Wetaba portfolio summary">
+        <div class="top-marquee-track">
+            <div class="top-marquee-copy">
+                <strong class="top-marquee-name">Dismas Wetaba</strong>
+                <span class="top-marquee-dot" aria-hidden="true">•</span>
+                <span class="top-marquee-role">Computer Science student at Meru University of Science and Technology</span>
+                <span class="top-marquee-dot" aria-hidden="true">•</span>
+                <span class="top-marquee-work">Building reliable web applications and backend systems with <span class="top-marquee-stack">Python, FastAPI, and PostgreSQL</span></span>
+            </div>
+            <div class="top-marquee-copy" aria-hidden="true">
+                <strong class="top-marquee-name">Dismas Wetaba</strong>
+                <span class="top-marquee-dot" aria-hidden="true">•</span>
+                <span class="top-marquee-role">Computer Science student at Meru University of Science and Technology</span>
+                <span class="top-marquee-dot" aria-hidden="true">•</span>
+                <span class="top-marquee-work">Building reliable web applications and backend systems with <span class="top-marquee-stack">Python, FastAPI, and PostgreSQL</span></span>
+            </div>
+        </div>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
     <!-- =====================================
          HEADER AND NAVIGATION
     ====================================== -->
-
     <header class="header" id="home">
-
         <nav class="navbar container" aria-label="Main navigation">
-
             <a href="#home" class="logo" aria-label="Dismas Wetaba home">
                 DW<span>.</span>
             </a>
 
-            <!-- Mobile navigation button -->
             <button
                 type="button"
                 class="menu-toggle"
@@ -103,946 +151,597 @@
                 aria-label="Open navigation menu"
                 aria-expanded="false"
                 aria-controls="nav-menu">
-
                 <span></span>
                 <span></span>
                 <span></span>
-
             </button>
 
             <ul class="nav-menu" id="nav-menu">
-
                 <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-
-                <li>
-                    <a href="documents/Dismas_Wetaba_CV.pdf"
-                       class="btn btn-primary nav-cv-button"
-                       download>
-                        Download CV
-                    </a>
-                </li>
-
+                <li><a href="#contact" class="nav-link nav-link-cta">Let's Talk</a></li>
             </ul>
-
         </nav>
-
     </header>
 
-
-    <main>
+    <main id="main-content">
 
         <!-- =====================================
              HERO SECTION
         ====================================== -->
-
         <section class="hero section" aria-labelledby="hero-title">
-
             <div class="container hero-content">
-
                 <div class="hero-text">
-
-                    <p class="hero-greeting">
-                        Hello, welcome to my portfolio.
-                    </p>
+                    <p class="hero-greeting">Hello, I'm Dismas Wetaba</p>
 
                     <h1 id="hero-title">
-                        I'm <span>Dismas Wetaba</span>
+                        Junior Backend &amp; Web Developer
+                        <span class="hero-highlight">building reliable Python systems.</span>
                     </h1>
 
-                    <h2>
-                        Computer Science Student |
-                        Aspiring Software Engineer
-                    </h2>
-
-                    <p class="hero-description">
-                        I am a Computer Science student at Meru University
-                        of Science and Technology, interested in building
-                        practical software solutions and understanding
-                        how reliable systems work.
+                    <p class="hero-lead">
+                        Computer Science student at Meru University of Science and Technology (Kenya), focused on
+                        <strong>Python backend services</strong>, <strong>PostgreSQL</strong> data modeling, and
+                        <strong>responsive web applications</strong>. I care about transaction safety, clean modular code,
+                        and practical security.
                     </p>
 
-                    <p class="hero-description">
-                        My interests include Python programming, backend
-                        development, databases, Linux and distributed
-                        systems engineering.
-                    </p>
-
-
-                    <!-- Main action buttons -->
+                    <ul class="hero-highlights" aria-label="Key strengths">
+                        <li>FastAPI &amp; Flask backends</li>
+                        <li>PostgreSQL &amp; data integrity</li>
+                        <li>Clean, secure code</li>
+                    </ul>
 
                     <div class="hero-buttons">
-
-                        <a href="documents/Dismas_Wetaba_CV.pdf"
-                           class="btn btn-primary"
-                           download>
-
-                            Download CV
-
-                        </a>
-
-                        <a href="#introduction-video"
-                           class="btn btn-secondary">
-
-                            Watch Introduction
-
-                        </a>
-
-                        <a href="#projects"
-                           class="btn btn-outline">
-
-                            View Projects
-
-                        </a>
-
-                        <a href="#contact"
-                           class="btn btn-outline">
-
-                            Contact Me
-
-                        </a>
-
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#education" class="btn btn-outline">Education</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="https://github.com/dismaswetaba" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View GitHub</a>
                     </div>
 
-
-                    <!-- Social links -->
-
                     <div class="hero-social-links">
-
                         <a href="https://github.com/dismaswetaba"
                            target="_blank"
                            rel="noopener noreferrer"
                            class="social-link"
-                           aria-label="Visit my GitHub profile">
-
-                            <img src="assets/icons/Github.svg"
-                                 alt=""
-                                 aria-hidden="true">
-
+                           aria-label="Visit Dismas Wetaba on GitHub">
+                            <img src="assets/icons/Github.svg" alt="" aria-hidden="true" width="22" height="22">
                             GitHub
-
                         </a>
-
                         <a href="https://www.linkedin.com/in/dismas-wetaba-399737439"
                            target="_blank"
                            rel="noopener noreferrer"
                            class="social-link"
-                           aria-label="Visit LinkedIn">
-
-                            <img src="assets/icons/linkedin.svg"
-                                 alt=""
-                                 aria-hidden="true">
-
+                           aria-label="Visit Dismas Wetaba on LinkedIn">
+                            <img src="assets/icons/linkedin.svg" alt="" aria-hidden="true" width="22" height="22">
                             LinkedIn
-
                         </a>
-
+                        <a href="mailto:dismaswetaba76@gmail.com"
+                           class="social-link"
+                           aria-label="Email Dismas Wetaba">
+                            <img src="assets/icons/email.svg" alt="" aria-hidden="true" width="22" height="22">
+                            Email
+                        </a>
                     </div>
-
                 </div>
-
-
-                <!-- Profile image -->
 
                 <div class="hero-image">
-
-                    <!-- Replace profile.jpg with your preferred image -->
-                    <img src="assets/images/profile.jpg"
-                         alt="Portrait of Dismas Wetaba"
-                         class="profile-image">
-
+                    <div class="hero-image-wrap">
+                        <img src="assets/images/profile.jpg"
+                             alt="Portrait of Dismas Wetaba, junior backend and web developer"
+                             class="profile-image"
+                             width="740"
+                             height="925"
+                             fetchpriority="high"
+                             decoding="async">
+                        <div class="hero-badge">
+                            <span class="hero-badge-dot" aria-hidden="true"></span>
+                            Backend &amp; Web Developer
+                        </div>
+                    </div>
                 </div>
-
             </div>
 
+            <a class="hero-scroll" href="#about" aria-label="Scroll to about section">
+                <span class="hero-scroll-mouse" aria-hidden="true"><span class="hero-scroll-wheel"></span></span>
+                <span>Scroll down</span>
+            </a>
         </section>
 
+        <!-- =====================================
+             STATS / HIGHLIGHTS
+        ====================================== -->
+        <div class="stats" aria-label="Highlights">
+            <div class="container stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 7l4 4"/><path d="M4 7h11a4 4 0 0 1 0 8h-1"/><path d="m16 21 4-4-4-4"/><path d="M20 17H9a4 4 0 0 1 0-8h1"/></svg>
+                    </div>
+                    <p class="stat-number">6+</p>
+                    <p class="stat-label">Projects Built</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+                    </div>
+                    <p class="stat-number">3+</p>
+                    <p class="stat-label">Core Languages</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v5c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 10v5c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-5"/></svg>
+                    </div>
+                    <p class="stat-number">2</p>
+                    <p class="stat-label">Backend Frameworks</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+                    </div>
+                    <p class="stat-number">End-to-End</p>
+                    <p class="stat-label">Backend to Web</p>
+                </div>
+            </div>
+        </div>
 
         <!-- =====================================
              ABOUT ME
         ====================================== -->
-
-        <section class="about section" id="about">
-
+        <section class="about section" id="about" aria-labelledby="about-heading">
             <div class="container">
-
                 <div class="section-heading">
-
                     <p class="section-subtitle">Get to know me</p>
-
-                    <h2>About Me</h2>
-
+                    <h2 id="about-heading">About Me</h2>
                 </div>
 
-
                 <div class="about-content">
-
                     <div class="about-text">
-
                         <p>
-                            My name is Dismas Wetaba, and I am a Computer
-                            Science student at Meru University of Science
-                            and Technology.
+                            I'm <strong>Dismas Wetaba</strong>, a first-year BSc Computer Science student at
+                            <strong>Meru University of Science and Technology</strong> in Kenya. I build practical software
+                            with a focus on <strong>Python backends</strong>, <strong>relational PostgreSQL schemas</strong>,
+                            and clean, responsive web interfaces.
                         </p>
-
                         <p>
-                            I enjoy learning how software works, solving
-                            programming problems and developing applications
-                            that address practical challenges.
+                            I care about the details that make systems dependable: transaction safety, validated inputs,
+                            modular code structure, and practical security controls. My projects reflect this&mdash;from
+                            idempotent order flows and row locking in SwiftCart to authenticated, role-based workflows in ZahanatiPulse.
                         </p>
-
                         <p>
-                            I am building my foundation in programming,
-                            web technologies, databases and Linux systems.
-                            I am particularly interested in backend
-                            engineering and distributed systems.
+                            I also do freelance work delivering and troubleshooting client websites (responsive fixes, GitHub Pages
+                            deployments, and technical SEO basics in Google Search Console). I'm comfortable working remote on
+                            Ubuntu Linux with Git/GitHub and clear written communication.
                         </p>
-
                         <p>
-                            Through personal projects and collaborative
-                            development, I aim to improve my technical
-                            abilities, learn good software engineering
-                            practices and contribute to useful technology.
+                            This portfolio highlights the projects I've built, the skills I'm growing, and the kind of reliable, practical
+                            software I enjoy creating.
                         </p>
-
                     </div>
 
-
-                    <div class="about-details">
-
+                    <div class="about-details reveal">
                         <div class="detail-item">
                             <h3>Name</h3>
                             <p>Dismas Wetaba</p>
                         </div>
-
                         <div class="detail-item">
-                            <h3>University</h3>
-                            <p>Meru University of Science and Technology</p>
+                            <h3>Location</h3>
+                            <p>Kenya</p>
                         </div>
-
                         <div class="detail-item">
-                            <h3>Field</h3>
-                            <p>Computer Science</p>
+                            <h3>Focus</h3>
+                            <p>Backend &amp; Web Development</p>
                         </div>
-
                         <div class="detail-item">
-                            <h3>Career Interest</h3>
-                            <p>Software and Backend Engineering</p>
+                            <h3>Interests</h3>
+                            <p>Backend systems &amp; web apps</p>
                         </div>
-
+                        <div class="detail-item detail-item-wide">
+                            <h3>Core strengths</h3>
+                            <p>API &amp; schema design, data integrity, security-minded development, clear documentation</p>
+                        </div>
                     </div>
-
                 </div>
-
             </div>
-
         </section>
-
 
         <!-- =====================================
              TECHNICAL SKILLS
         ====================================== -->
-
-        <section class="skills section" id="skills">
-
+        <section class="skills section" id="skills" aria-labelledby="skills-heading">
             <div class="container">
-
                 <div class="section-heading">
-
-                    <p class="section-subtitle">What I am learning</p>
-
-                    <h2>Technical Skills</h2>
-
-                    <p>
-                        Technologies and tools I have worked with or
-                        am currently learning.
-                    </p>
-
+                    <p class="section-subtitle">What I work with</p>
+                    <h2 id="skills-heading">Technical Skills</h2>
+                    <p>Technologies and tools I use to build reliable, secure, and maintainable software.</p>
                 </div>
-
 
                 <div class="skills-grid">
-
                     <article class="skill-card">
-
-                        <h3>Programming</h3>
-
+                        <h3>Languages</h3>
                         <ul>
-                            <li>Python</li>
-                            <li>C Programming</li>
-                        </ul>
-
-                    </article>
-
-
-                    <article class="skill-card">
-
-                        <h3>Web Development</h3>
-
-                        <ul>
+                            <li>Python (functions, OOP, type hints)</li>
+                            <li>C</li>
+                            <li>SQL</li>
                             <li>HTML5</li>
                             <li>CSS3</li>
-                            <li>Responsive Web Design</li>
-                            <li>JavaScript - Learning</li>
+                            <li>JavaScript</li>
                         </ul>
-
                     </article>
-
-
                     <article class="skill-card">
-
-                        <h3>Backend Development</h3>
-
+                        <h3>Backend &amp; Data</h3>
                         <ul>
-                            <li>Python Backend Development</li>
-                            <li>Flask - Learning</li>
-                            <li>REST API Fundamentals</li>
+                            <li>FastAPI</li>
+                            <li>Flask</li>
+                            <li>Pydantic</li>
+                            <li>SQLAlchemy ORM</li>
+                            <li>Alembic Migrations</li>
+                            <li>PostgreSQL (constraints, indexes, JSONB)</li>
+                            <li>Jinja2</li>
+                            <li>REST APIs</li>
                         </ul>
-
                     </article>
-
-
                     <article class="skill-card">
-
-                        <h3>Databases</h3>
-
+                        <h3>Security &amp; Reliability</h3>
                         <ul>
-                            <li>PostgreSQL - Learning</li>
-                            <li>Microsoft Access</li>
-                            <li>SQL Fundamentals</li>
+                            <li>CSRF tokens &amp; login rate limiting</li>
+                            <li>Argon2id password hashing</li>
+                            <li>HttpOnly/SameSite sessions</li>
+                            <li>SHA-256 token hashing</li>
+                            <li>MFA for important accounts</li>
+                            <li>Idempotency keys</li>
+                            <li>Row locking (SELECT ... FOR UPDATE)</li>
                         </ul>
-
                     </article>
-
-
                     <article class="skill-card">
-
-                        <h3>Development Tools</h3>
-
+                        <h3>Tools &amp; Platforms</h3>
                         <ul>
-                            <li>Git</li>
-                            <li>GitHub</li>
-                            <li>Terminal</li>
-                            <li>Visual Studio Code</li>
-                            <li>Google Search console for SEO</li>
+                            <li>Git &amp; GitHub</li>
+                            <li>Linux (Ubuntu CLI)</li>
+                            <li>VS Code</li>
+                            <li>Cloudinary</li>
+                            <li>Render</li>
+                            <li>Neon PostgreSQL</li>
+                            <li>Google Search Console</li>
                         </ul>
-
                     </article>
-
-
-                    <article class="skill-card">
-
-                        <h3>Operating Systems</h3>
-
-                        <ul>
-                            <li>Linux (Ubuntu)</li>
-                            <li>Windows</li>
-                            <li>Linux Command Line</li>
-                        </ul>
-
-                    </article>
-
                 </div>
-
             </div>
-
         </section>
 
+        <!-- =====================================
+             WHAT I DO
+        ====================================== -->
+        <section class="services section" id="services" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">What I do</p>
+                    <h2 id="services-heading">How I Can Help</h2>
+                    <p>Practical, quality-focused development services for web products and backends.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="m7 10 2 2 4-4"/></svg>
+                        </div>
+                        <h3>Backend Development</h3>
+                        <p>Reliable Python APIs and services with FastAPI/Flask, clean architecture, validated data, and secure authentication flows.</p>
+                        <ul class="service-tags">
+                            <li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>Auth</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 12v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-7"/></svg>
+                        </div>
+                        <h3>Database &amp; Data Integrity</h3>
+                        <p>Well-modeled PostgreSQL schemas with constraints, migrations, and transaction-safe operations that keep data correct under real use.</p>
+                        <ul class="service-tags">
+                            <li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic</li><li>Transactions</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><line x1="2" y1="20" x2="22" y2="20"/><line x1="9" y1="10" x2="15" y2="10"/><line x1="12" y1="7" x2="12" y2="13"/></svg>
+                        </div>
+                        <h3>Web Development &amp; Fixes</h3>
+                        <p>Responsive, fast websites and landing pages, plus troubleshooting broken layouts, deployments, and technical SEO basics.</p>
+                        <ul class="service-tags">
+                            <li>HTML/CSS/JS</li><li>Responsive</li><li>SEO</li><li>GitHub Pages</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
 
         <!-- =====================================
              PROJECTS
         ====================================== -->
-
-        <section class="projects section" id="projects">
-
+        <section class="projects section" id="projects" aria-labelledby="projects-heading">
             <div class="container">
-
                 <div class="section-heading">
-
-                    <p class="section-subtitle">What I have built</p>
-
-                    <h2>My Projects</h2>
-
-                    <p>
-                        A selection of personal and collaborative
-                        projects demonstrating my practical learning
-                        and development experience.
-                    </p>
-
+                    <p class="section-subtitle">What I've built</p>
+                    <h2 id="projects-heading">Projects</h2>
+                    <p>Selected projects showing my backend engineering, data integrity, and web development work.</p>
                 </div>
-
 
                 <div class="projects-grid">
-
-
-                    <!-- PROJECT 1: ZAHANATIPULSE -->
-
-                    <article class="project-card">
-
+                    <!-- PROJECT 1: SWIFTCART -->
+                    <article class="project-card project-card-featured">
                         <div class="project-image">
+                            <img src="assets/images/projects/swiftcart.png"
+                                 alt="SwiftCart e-commerce web application screenshot"
+                                 width="1280" height="720" loading="lazy" decoding="async">
+                            <span class="project-badge">Featured</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>SwiftCart</h3>
+                            <span class="project-type">Featured Project • In Progress</span>
+                            <p class="project-description">A dynamic web application for buying and selling goods online. Built as a modular FastAPI + PostgreSQL platform with transaction-safe checkout (idempotency keys, cart row locking, atomic stock updates), secure guest order tracking using SHA-256 hashed tokens, and verified-revenue safeguards.</p>
+                            <p class="project-technologies">Python • FastAPI • PostgreSQL (Neon) • SQLAlchemy • Alembic • Pydantic • Jinja2 • Cloudinary</p>
+                            <div class="project-actions">
+                                <a href="https://github.com/dismaswetaba/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-link">View on GitHub</a>
+                            </div>
+                        </div>
+                    </article>
 
+                    <!-- PROJECT 2: ZAHANATIPULSE -->
+                    <article class="project-card">
+                        <div class="project-image">
                             <img src="assets/images/projects/zahanatipulse.png"
-                                 alt="ZahanatiPulse project screenshot"
-                                 loading="lazy">
-
+                                 alt="ZahanatiPulse healthcare management web app screenshot"
+                                 width="1280" height="720" loading="lazy" decoding="async">
                         </div>
-
                         <div class="project-info">
-
                             <h3>ZahanatiPulse</h3>
-
-                            <span class="project-type">
-                                Collaborative Project
-                            </span>
-
-                            <p>
-                                A collaborative healthcare management
-                                project focused on patient management,
-                                authentication, user roles and database
-                                integration.
-                            </p>
-
-                            <p class="project-technologies">
-                                Python | Flask | PostgreSQL | Git |
-                                CSS3 | HTML5 | JavaScript
-                            </p>
-
+                            <span class="project-type">Collaborative Project</span>
+                            <p class="project-description">A collaborative healthcare management web app covering patient records, account authentication, user role checks, and PostgreSQL persistence, built with a student team using Git workflows.</p>
+                            <p class="project-technologies">Python • Flask • PostgreSQL • HTML5 • CSS3 • JavaScript • Git</p>
                             <div class="project-actions">
-
-                                <a href="https://zahanatipulse.onrender.com"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-primary project-link">
-
-                                    View Live Project
-
-                                </a>
-
+                                <a href="https://zahanatipulse.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-link">View Live Project</a>
                             </div>
-
                         </div>
-
                     </article>
 
-
-                    <!-- PROJECT 2: SHOP RECEIPT SYSTEM -->
-
+                    <!-- PROJECT 3: SHOP RECEIPT SYSTEM -->
                     <article class="project-card">
-
                         <div class="project-image">
-
                             <img src="assets/images/projects/shop-receipt-system.png"
-                                 alt="Shop Receipt System screenshot"
-                                 loading="lazy">
-
+                                 alt="Shop Receipt System Python project screenshot"
+                                 width="1280" height="720" loading="lazy" decoding="async">
                         </div>
-
                         <div class="project-info">
-
                             <h3>Shop Receipt System</h3>
-
-                            <span class="project-type">
-                                Personal Project
-                            </span>
-
-                            <p>
-                                A Python project developed to practise
-                                programming fundamentals and automate
-                                shop receipt generation.
-                            </p>
-
-                            <p class="project-technologies">
-                                Python
-                            </p>
-
+                            <span class="project-type">Personal Python Project</span>
+                            <p class="project-description">A Python application that automates itemized retail receipt formatting and totals calculation, built to practice clean programming fundamentals.</p>
+                            <p class="project-technologies">Python</p>
                             <div class="project-actions">
-
-                                <a href="https://github.com/dismaswetaba/shop-receipt-system"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-primary project-link">
-
-                                    View Repository
-
-                                </a>
-
+                                <a href="https://github.com/dismaswetaba/shop-receipt-system" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-link">View Repository</a>
                             </div>
-
                         </div>
-
                     </article>
 
-
-                    <!-- PROJECT 3: USER CONFIGURATION MANAGER -->
-
+                    <!-- PROJECT 4: USER CONFIGURATION MANAGER -->
                     <article class="project-card">
-
                         <div class="project-image">
-
                             <img src="assets/images/projects/user-settings-manager.png"
-                                 alt="User Configuration Manager screenshot"
-                                 loading="lazy">
-
+                                 alt="User Configuration Manager Python project screenshot"
+                                 width="1280" height="720" loading="lazy" decoding="async">
                         </div>
-
                         <div class="project-info">
-
                             <h3>User Configuration Manager</h3>
-
-                            <span class="project-type">
-                                Personal Project
-                            </span>
-
-                            <p>
-                                A Python project demonstrating my
-                                interest in application configuration
-                                and software organisation.
-                            </p>
-
-                            <p class="project-technologies">
-                                Python | Functions | Classes
-                            </p>
-
+                            <span class="project-type">Personal Python Project</span>
+                            <p class="project-description">A class-based Python utility for managing user configuration, built to practice modular code organization with functions and classes.</p>
+                            <p class="project-technologies">Python • Functions • Classes</p>
                             <div class="project-actions">
-
-                                <a href="https://github.com/dismaswetaba/user-configuration-manager"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-primary project-link">
-
-                                    View Project Repository
-
-                                </a>
-
+                                <a href="https://github.com/dismaswetaba/user-configuration-manager" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-link">View Repository</a>
                             </div>
-
                         </div>
-
                     </article>
 
-
-                    <!-- PROJECT 4: E-COMMERCE WEBSITE -->
-
+                    <!-- PROJECT 5: E-COMMERCE WEBSITE -->
                     <article class="project-card">
-
                         <div class="project-image">
-
                             <img src="assets/images/projects/ecommerce.png"
-                                 alt="E-commerce website screenshot"
-                                 loading="lazy">
-
+                                 alt="E-commerce website project screenshot"
+                                 width="1280" height="720" loading="lazy" decoding="async">
                         </div>
-
                         <div class="project-info">
-
                             <h3>E-commerce Website</h3>
-
-                            <span class="project-type">
-                                Web Development Project
-                            </span>
-
-                            <p>
-                                A practice e-commerce website featuring
-                                product categories, product presentation
-                                and WhatsApp ordering functionality.
-                            </p>
-
-                            <p class="project-technologies">
-                                HTML | CSS
-                            </p>
-
+                            <span class="project-type">Web Development Project</span>
+                            <p class="project-description">A responsive practice e-commerce website featuring product categories, product presentation, and WhatsApp ordering flow.</p>
+                            <p class="project-technologies">HTML5 • CSS3 • JavaScript</p>
                             <div class="project-actions">
-
-                                <a href="https://dismaswetaba.github.io/e_comerce_website"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-primary project-link">
-
-                                    View Live Website
-
-                                </a>
-
+                                <a href="https://dismaswetaba.github.io/e_comerce_website" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-link">View Live Website</a>
                             </div>
-
                         </div>
-
                     </article>
 
-
-                    <!-- PROJECT 5: PERSONAL WEBSITE -->
-
+                    <!-- PROJECT 6: PERSONAL WEBSITE -->
                     <article class="project-card">
-
                         <div class="project-image">
-
                             <img src="assets/images/projects/personal-website.png"
-                                 alt="Personal website screenshot"
-                                 loading="lazy">
-
+                                 alt="Personal website project screenshot"
+                                 width="1280" height="720" loading="lazy" decoding="async">
                         </div>
-
                         <div class="project-info">
-
                             <h3>Personal Website</h3>
-
-                            <span class="project-type">
-                                Web Development Project
-                            </span>
-
-                            <p>
-                                A personal website developed to showcase
-                                my background, interests and web
-                                development projects.
-                            </p>
-
-                            <p class="project-technologies">
-                                HTML | CSS
-                            </p>
-
+                            <span class="project-type">Web Development Project</span>
+                            <p class="project-description">An earlier personal website built to showcase my background and projects while practicing front-end fundamentals.</p>
+                            <p class="project-technologies">HTML5 • CSS3</p>
                             <div class="project-actions">
-
-                                <a href="https://dismaswetaba.github.io/personal_website"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-primary project-link">
-
-                                    Visit Live Website
-
-                                </a>
-
+                                <a href="https://dismaswetaba.github.io/personal_website" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-link">Visit Live Website</a>
                             </div>
-
                         </div>
-
                     </article>
-
                 </div>
-
             </div>
-
         </section>
-
 
         <!-- =====================================
              EDUCATION
         ====================================== -->
-
-        <section class="education section" id="education">
-
+        <section class="education section" id="education" aria-labelledby="education-heading">
             <div class="container">
-
                 <div class="section-heading">
-
                     <p class="section-subtitle">My academic background</p>
-
-                    <h2>Education</h2>
-
+                    <h2 id="education-heading">Education</h2>
                 </div>
 
-
-                <div class="education-card">
-
-                    <h3>Meru University of Science and Technology</h3>
-
-                    <p class="education-course">
-                        Bachelor of Science in Computer Science
-                    </p>
-
-                    <p>
-                        School of Computing and Informatics
-                    </p>
-
-                    <span class="education-period">
-                        2026 - Present
-                    </span>
-
+                <div class="education-list">
+                    <div class="education-card">
+                        <h3>Meru University of Science and Technology</h3>
+                        <p class="education-course">Bachelor of Science in Computer Science</p>
+                        <p>School of Computing and Informatics • Meru, Kenya</p>
+                        <span class="education-period">2026 – Present</span>
+                    </div>
+                    <div class="education-card">
+                        <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+                        <p class="education-course">Secondary Education</p>
+                        <p>Mean Grade: B Plain</p>
+                        <span class="education-period">Completed 2025</span>
+                    </div>
                 </div>
-
-
-                <div class="education-card">
-
-                    <h3>Secondary Education</h3>
-
-                    <p class="education-course">
-                        Kenya Certificate of Secondary Education (KCSE)
-                    </p>
-
-                    <p>
-                        Mean Grade: B Plain
-                    </p>
-
-                    <span class="education-period">
-                        Completed 2025
-                    </span>
-
-                </div>
-
             </div>
-
         </section>
-
 
         <!-- =====================================
              INTRODUCTION VIDEO
         ====================================== -->
-
-        <section class="introduction-video section"
-                 id="introduction-video">
-
+        <section class="introduction-video section" id="introduction-video" aria-labelledby="video-heading">
             <div class="container">
-
                 <div class="section-heading">
-
-                    <p class="section-subtitle">A little about me</p>
-
-                    <h2>Introduction Video</h2>
-
-                    <p>
-                        Get to know me, my learning journey and
-                        my interests in technology.
-                    </p>
-
+                    <p class="section-subtitle">A quick introduction</p>
+                    <h2 id="video-heading">Introduction Video</h2>
+                    <p>Introduction to what computer science entail and its value to the society and and individuals students</p>
                 </div>
 
-
                 <div class="video-container">
-
-                    <!--
-                        To change the video:
-                        1. Put your new video inside assets/videos/.
-                        2. Change the source path below.
-                        3. Change the poster image if necessary.
-                    -->
-
                     <video
                         id="introduction-video-player"
                         controls
-                        preload="metadata"
-                        poster="assets/images/profile.jpg">
-
-                        <source
-                            src="assets/videos/introduction.mp4"
-                            type="video/mp4">
-
+                        preload="none"
+                        poster="assets/images/profile.jpg"
+                        width="1280"
+                        height="720">
+                        <source src="assets/videos/introduction.mp4" type="video/mp4">
                         Your browser does not support HTML video.
-
                     </video>
-
                 </div>
-
             </div>
-
         </section>
-
 
         <!-- =====================================
              CONTACT
         ====================================== -->
-
-        <section class="contact section" id="contact">
-
+        <section class="contact section" id="contact" aria-labelledby="contact-heading">
             <div class="container">
-
                 <div class="section-heading">
-
                     <p class="section-subtitle">Let's connect</p>
-
-                    <h2>Contact Me</h2>
-
-                    <p>
-                        Interested in collaborating, discussing a
-                        project or connecting professionally?
-                        Feel free to reach out.
-                    </p>
-
+                    <h2 id="contact-heading">Contact Me</h2>
+                    <p>Want to connect, collaborate, or talk about a project? Feel free to reach out.</p>
                 </div>
 
-
-                <div class="contact-content">
-
-
-                    <!-- EMAIL -->
-
+                <div class="contact-content reveal">
                     <div class="contact-item">
-
                         <div class="contact-icon">
-                            <img src="assets/icons/email.svg"
-                                 alt=""
-                                 aria-hidden="true">
+                            <img src="assets/icons/email.svg" alt="" aria-hidden="true" width="28" height="28" loading="lazy">
                         </div>
-
                         <h3>Email</h3>
-
-                        <a href="mailto:dismaswetaba@gmail.com"
-                           class="btn btn-outline contact-action">
-
-                            Send Me an Email
-
-                        </a>
-
+                        <p class="contact-detail">dismaswetaba76@gmail.com</p>
+                        <a href="mailto:dismaswetaba76@gmail.com" class="btn btn-outline contact-action">Send Email</a>
                     </div>
 
-
-                    <!-- PHONE -->
-
                     <div class="contact-item">
-
                         <div class="contact-icon">
-                            <img src="assets/icons/phone.svg"
-                                 alt=""
-                                 aria-hidden="true">
+                            <img src="assets/icons/phone.svg" alt="" aria-hidden="true" width="28" height="28" loading="lazy">
                         </div>
-
-                        <h3>Phone Number</h3>
-
-                        <a href="tel:+254704993601"
-                           class="btn btn-outline contact-action">
-
-                            Call Me
-
-                        </a>
-
+                        <h3>Phone</h3>
+                        <p class="contact-detail">+254 704 993 601</p>
+                        <a href="tel:+254704993601" class="btn btn-outline contact-action">Call Me</a>
                     </div>
 
-
-                    <!-- WHATSAPP -->
-
                     <div class="contact-item">
-
                         <div class="contact-icon">
-                            <img src="assets/icons/WhatsApp.svg"
-                                 alt=""
-                                 aria-hidden="true">
+                            <img src="assets/icons/WhatsApp.svg" alt="" aria-hidden="true" width="28" height="28" loading="lazy">
                         </div>
-
                         <h3>WhatsApp</h3>
-
-                        <a href="https://wa.me/254704993601"
+                        <p class="contact-detail">Quick response</p>
+                        <a href="https://wa.me/254704993601?text=Hi%20Dismas%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
                            target="_blank"
                            rel="noopener noreferrer"
                            class="btn btn-primary contact-action">
-
                             Chat on WhatsApp
-
                         </a>
-
                     </div>
-
                 </div>
 
-
-                <!-- SOCIAL MEDIA -->
-
                 <div class="contact-social-links">
-
                     <a href="https://github.com/dismaswetaba"
                        target="_blank"
                        rel="noopener noreferrer"
                        class="btn btn-secondary">
-
-                        <img src="assets/icons/Github.svg"
-                             alt=""
-                             aria-hidden="true">
-
-                        Visit GitHub
-
+                        <img src="assets/icons/Github.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy">
+                        GitHub
                     </a>
-
-
                     <a href="https://www.linkedin.com/in/dismas-wetaba-399737439"
                        target="_blank"
                        rel="noopener noreferrer"
                        class="btn btn-secondary">
-
-                        <img src="assets/icons/linkedin.svg"
-                             alt=""
-                             aria-hidden="true">
-
-                        Visit LinkedIn
-
+                        <img src="assets/icons/linkedin.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy">
+                        LinkedIn
                     </a>
-
                 </div>
-
             </div>
-
         </section>
 
     </main>
 
-
     <!-- =====================================
          FOOTER
     ====================================== -->
-
     <footer class="footer">
-
-        <div class="container">
-
-            <div class="footer-content">
-
-                <a href="#home" class="footer-logo">
-                    DW<span>.</span>
-                </a>
-
-                <p>
-                    Dismas Wetaba | Computer Science Student
-                </p>
-
-                <p>
-                    Building knowledge, solving problems
-                    and developing practical software solutions.
-                </p>
-
-
-                <div class="footer-links">
-
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-
-                </div>
-
-
-                <p class="copyright">
-                    &copy;
-                    <span id="current-year">2026</span>
-                    Dismas Wetaba. All rights reserved.
-                </p>
-
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <p class="footer-logo">DW<span>.</span></p>
+                <p class="footer-name">Dismas Wetaba</p>
+                <p class="footer-tagline">Junior Backend &amp; Web Developer &bull; Python &bull; FastAPI &bull; PostgreSQL</p>
             </div>
 
-        </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
 
+            <div class="footer-meta">
+                <a class="footer-email" href="mailto:dismaswetaba76@gmail.com">dismaswetaba76@gmail.com</a>
+                <p class="footer-copy">&copy; 2026 Dismas Wetaba. Built with HTML, CSS &amp; JavaScript.</p>
+            </div>
+        </div>
     </footer>
 
-
-    <!-- =====================================
-         FLOATING WHATSAPP BUTTON
-    ====================================== -->
-
-    <a href="https://wa.me/254704993601"
-       class="whatsap-button"
+    <a href="https://wa.me/254704993601?text=Hi%20Dismas%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+       class="whatsapp-button"
        target="_blank"
        rel="noopener noreferrer"
-       aria-label="Contact me on WhatsApp">
-
-        <img src="assets/icons/WhatsApp.svg"
-             alt=""
-             aria-hidden="true">
-             <span>Chat on WhatsApp</span>
-
+       aria-label="Chat with Dismas on WhatsApp">
+        <img src="assets/icons/WhatsApp.svg" alt="" aria-hidden="true" width="30" height="30">
+        <span class="whatsapp-tooltip">Chat on WhatsApp</span>
     </a>
 
-
-    <!-- JavaScript -->
-    <script src="js/main.js"></script>
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
 
 </body>
-
 </html>

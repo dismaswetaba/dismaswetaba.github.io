@@ -8,7 +8,6 @@
 ========================================= */
 
 @media screen and (max-width: 1100px) {
-
     .nav-menu {
         gap: 18px;
     }
@@ -25,6 +24,9 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 
@@ -33,44 +35,32 @@
 ========================================= */
 
 @media screen and (max-width: 900px) {
-
     .section {
         padding: 80px 0;
     }
 
     /* Navigation */
-
     .menu-toggle {
         display: flex;
     }
 
     .nav-menu {
         position: absolute;
-
         top: var(--header-height);
         left: 0;
-
         width: 100%;
-
         display: flex;
         flex-direction: column;
         align-items: stretch;
-
         gap: 0;
-
         padding: 15px 4% 25px;
-
         background-color: var(--white);
-
         border-bottom: 1px solid var(--border);
         box-shadow: var(--shadow-md);
-
         opacity: 0;
         visibility: hidden;
         pointer-events: none;
-
         transform: translateY(-10px);
-
         transition:
             opacity var(--transition),
             visibility var(--transition),
@@ -102,38 +92,64 @@
         display: none;
     }
 
-    .nav-menu .nav-cv-button {
-        width: 100%;
-        margin-top: 10px;
+    .nav-menu .nav-link-cta {
+        display: inline-flex;
+        justify-content: center;
+        width: calc(100% - 20px);
+        margin: 10px 10px 0;
+        padding: 12px 20px !important;
     }
 
-
     /* Hero */
-
     .hero {
         min-height: auto;
     }
 
     .hero-content {
-        grid-template-columns: 1fr 0.8fr;
-        gap: 30px;
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-image {
+        order: -1;
+    }
+
+    .hero-image-wrap {
+        width: min(65vw, 340px);
+        margin: 0 auto;
+    }
+
+    .profile-image {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        text-align: center;
     }
 
     .hero-text h1 {
         font-size: 2.6rem;
     }
 
-    .hero-text h2 {
-        font-size: 1.15rem;
+    .hero-lead {
+        margin-left: auto;
+        margin-right: auto;
     }
 
-    .profile-image {
-        max-width: 300px;
+    .hero-highlights,
+    .hero-buttons,
+    .hero-social-links {
+        justify-content: center;
     }
 
+    .hero-scroll {
+        margin-top: 10px;
+    }
 
     /* About */
-
     .about-content {
         grid-template-columns: 1fr;
         gap: 35px;
@@ -143,24 +159,32 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .detail-item-wide {
+        grid-column: span 2;
+    }
 
-    /* Projects */
-
-    .projects-grid {
+    /* Services */
+    .services-grid {
+        grid-template-columns: 1fr;
         gap: 22px;
     }
 
-    .project-image {
-        height: 210px;
+    /* Projects */
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
     }
 
+    .project-image {
+        aspect-ratio: 16 / 10;
+        height: auto;
+        padding: 8px;
+    }
 
     /* Contact */
-
     .contact-content {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
 
@@ -169,7 +193,6 @@
 ========================================= */
 
 @media screen and (max-width: 650px) {
-
     .container {
         width: 90%;
     }
@@ -186,94 +209,120 @@
         font-size: 2rem;
     }
 
-
     /* Hero */
-
     .hero {
-        padding-top: 65px;
+        padding-top: 60px;
     }
 
     .hero-content {
-        grid-template-columns: 1fr;
-        gap: 45px;
+        gap: 35px;
     }
 
-    .hero-text {
-        text-align: center;
-    }
-
-    .hero-text h1 {
-        font-size: 2.5rem;
-    }
-
-    .hero-text h2 {
-        font-size: 1.1rem;
-    }
-
-    .hero-description {
-        font-size: 0.94rem;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .hero-buttons .btn {
-        min-width: 145px;
-    }
-
-    .hero-social-links {
-        justify-content: center;
-    }
-
-    .hero-image {
-        order: -1;
+    .hero-image-wrap {
+        width: min(78vw, 320px);
+        margin: 0 auto 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 
     .profile-image {
-        width: 75%;
-        max-width: 280px;
-        aspect-ratio: 4 / 4.5;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        object-position: center 18%;
+        border-width: 5px;
     }
 
+    .hero-badge {
+        position: static;
+        transform: none;
+        margin: 14px auto 0;
+        white-space: normal;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-highlight {
+        font-size: 0.6em;
+    }
+
+    .hero-lead {
+        font-size: 0.98rem;
+    }
+
+    .hero-highlights {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    /* Stats */
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+    }
+
+    .stat-card {
+        padding: 20px 14px;
+    }
+
+    .stat-number {
+        font-size: 1.4rem;
+    }
+
+    .stat-label {
+        font-size: 0.8rem;
+    }
 
     /* About */
-
     .about-details {
         grid-template-columns: 1fr;
     }
 
-    .detail-item {
-        padding: 17px;
+    .detail-item-wide {
+        grid-column: span 1;
     }
 
-
     /* Skills */
-
     .skills-grid {
         grid-template-columns: 1fr;
         gap: 18px;
     }
 
-    .skill-card {
-        padding: 25px;
+    /* Services */
+    .service-card {
+        padding: 28px 22px;
     }
 
-
-    /* Projects */
-
+    /* Projects — one clear card per row */
     .projects-grid {
         grid-template-columns: 1fr;
-        gap: 25px;
+        gap: 24px;
     }
 
     .project-image {
-        height: 220px;
+        aspect-ratio: 16 / 10;
+        padding: 8px;
     }
 
     .project-info {
-        padding: 23px;
+        padding: 22px;
     }
 
     .project-actions {
@@ -284,60 +333,40 @@
         width: 100%;
     }
 
-
-    /* Education */
-
-    .education-card {
-        padding: 25px 22px;
-    }
-
-    .education-card h3 {
-        font-size: 1.05rem;
-    }
-
-
-    /* Video */
-
-    .video-container {
-        border-radius: var(--radius-md);
-    }
-
-
     /* Contact */
-
     .contact-content {
         grid-template-columns: 1fr;
         gap: 20px;
-    }
-
-    .contact-item {
-        padding: 30px 20px;
-    }
-
-    .contact-social-links {
-        flex-direction: column;
-        align-items: stretch;
     }
 
     .contact-social-links a {
         width: 100%;
     }
 
-
-    /* Footer */
-
     .footer-links {
-        gap: 17px;
+        gap: 8px 16px;
     }
 
-    .floating-whatsapp {
-        right: 18px;
-        bottom: 18px;
-
+    /* Floating WhatsApp — clean circle on phones */
+    .whatsapp-button {
+        right: 16px;
+        bottom: 16px;
         width: 54px;
         height: 54px;
     }
-
+    .whatsapp-button img {
+        width: 27px;
+        height: 27px;
+    }
+    .whatsapp-tooltip {
+        display: none;
+    }
+    .back-to-top {
+        right: 16px;
+        bottom: 82px;
+        width: 42px;
+        height: 42px;
+    }
 }
 
 
@@ -346,7 +375,6 @@
 ========================================= */
 
 @media screen and (max-width: 380px) {
-
     body {
         font-size: 14px;
     }
@@ -356,38 +384,21 @@
     }
 
     .hero-text h1 {
-        font-size: 2.1rem;
+        font-size: 2rem;
     }
 
-    .hero-text h2 {
-        font-size: 1rem;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .hero-buttons .btn {
-        width: 100%;
+    .hero-image-wrap {
+        width: min(88vw, 290px);
     }
 
     .profile-image {
-        width: 85%;
+        max-width: 290px;
     }
 
-    .project-image {
-        height: 185px;
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
     }
-
-    .project-info h3 {
-        font-size: 1.1rem;
-    }
-
-    .contact-social-links a {
-        min-width: 0;
-    }
-
 }
 
 
@@ -395,29 +406,15 @@
    5. LANDSCAPE MOBILE DEVICES
 ========================================= */
 
-/* =========================================
-   5. LANDSCAPE MOBILE DEVICES
-========================================= */
-
 @media screen and (max-height: 500px) and (orientation: landscape) {
-    .whatsap-button {
-        right: 15px;
-        bottom: 15px;
-        padding: 12px 17px;
-        font-size: 13px;
+    .whatsapp-button {
+        right: 14px;
+        bottom: 14px;
+        width: 50px;
+        height: 50px;
     }
-
-    .whatsap-button img {
-        width: 22px;
-        height: 22px;
-    }
-
-    .hero {
-        padding-top: 45px;
-        padding-bottom: 45px;
-    }
-
-    .profile-image {
-        max-width: 220px;
+    .whatsapp-button img {
+        width: 25px;
+        height: 25px;
     }
 }

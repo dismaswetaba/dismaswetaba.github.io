@@ -4,3 +4,6 @@ venv
 .vscode
 __pycache__/
 __pytestcache__/
+
+# Personal resume (keep local, do not publish)
+Dismas-Wetaba-Resume.pdf
