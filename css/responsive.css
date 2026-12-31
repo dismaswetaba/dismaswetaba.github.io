@@ -264,12 +264,18 @@
     }
 
     .hero-buttons {
-        flex-direction: column;
-        align-items: stretch;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
     }
 
     .hero-buttons .btn {
-        width: 100%;
+        width: auto;
+        min-height: 42px;
+        padding: 10px 16px;
+        font-size: 0.85rem;
     }
 
     /* Stats */
@@ -398,6 +404,15 @@
     .stats-grid {
         grid-template-columns: 1fr 1fr;
         gap: 10px;
+    }
+
+    .hero-buttons {
+        gap: 8px;
+    }
+
+    .hero-buttons .btn {
+        padding: 9px 13px;
+        font-size: 0.82rem;
     }
 }
 

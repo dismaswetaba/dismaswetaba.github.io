@@ -1,78 +1,68 @@
-# 👋 Hi, I'm Dismas Wetaba
+# Dismas Wetaba
 
-### Computer Science Student | Aspiring Software Engineer | Backend & Distributed Systems Enthusiast
+**Web & Backend Engineer in Kenya** · Python · FastAPI · PostgreSQL
 
-I am a Computer Science student at **Meru University of Science and Technology, Kenya**, passionate about understanding how software works and building solutions that solve real-world problems.
-
-My journey is driven by curiosity, continuous learning, and a desire to build reliable software systems — from simple applications to systems that communicate and operate across multiple computers.
-
-I believe in learning by building, understanding the fundamentals, and improving with every project.
-
----
-
-## 🚀 What I'm Working Towards
-
-- 🖥️ Strengthening my programming skills with **Python and C**.
-- ⚙️ Exploring backend development, APIs, and software architecture.
-- 🗄️ Learning database design and management with **PostgreSQL and SQL**.
-- 🐧 Developing my Linux and command-line skills using **Ubuntu**.
-- 🌐 Building practical web applications with HTML, CSS, and JavaScript.
-- 🔗 Exploring **Distributed Systems Engineering** and reliable software infrastructure.
-
-## 🛠️ Technologies & Tools
-
-**Languages**
-- Python
-- C
-- HTML5
-- CSS3
-- JavaScript
-
-**Backend & Databases**
-- Flask
-- PostgreSQL
-- SQL
-- Microsoft Access
-
-**Tools & Environment**
-- Git & GitHub
-- Linux (Ubuntu)
-- Visual Studio Code
-- Linux Terminal
-
-## 💻 Featured Projects
-
-Here are some projects from my learning and development journey:
-
-| Project | Description | Technologies |
-|---|---|---|
-| [Shop Receipt System](https://github.com/dismaswetaba/shop-receipt-system) | A Python application for generating shop receipts. | Python |
-| [User Configuration Manager](https://github.com/dismaswetaba/user-configuration-manager) | A project exploring configuration management using Python. | Python |
-| [E-commerce Website](https://dismaswetaba.github.io/e_comerce_website) | A practice e-commerce website with product categories and WhatsApp ordering. | HTML, CSS |
-| [Personal Website](https://dismaswetaba.github.io/personal_website) | An earlier personal website project. | HTML, CSS |
-| ZahanatiPulse | A collaborative healthcare management system. | Python, Flask, PostgreSQL, HTML, CSS, JavaScript |
-
-## 📈 My Development Philosophy
-
-- Understand the problem before writing code.
-- Build projects instead of only following tutorials.
-- Write readable, maintainable code.
-- Learn the fundamentals before relying on abstractions.
-- Use Git to track progress and collaborate.
-- Treat every mistake as an opportunity to understand something better.
-
-## 🌍 Find Me Online
-
-- 🌐 **Portfolio:** [Visit my website](https://dismaswetaba.github.io/personal_website)
-- 💻 **GitHub:** [@dismaswetaba](https://github.com/dismaswetaba)
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dismas-wetaba-399737439)
-- 📧 **Email:** [dismaswetaba@gmail.com](mailto:dismaswetaba@gmail.com)
-- 💬 **WhatsApp:** [Let's connect](https://wa.me/254704993601)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 
 ---
 
-### 💡 Building today. Understanding deeply. Engineering for tomorrow.
+I'm **Dismas Wetaba**, a Web & Backend Engineer in Kenya and a first-year BSc Computer Science student at **Meru University of Science and Technology**. I build reliable Python backends, well-modeled PostgreSQL schemas, and responsive web applications with an emphasis on transaction safety, validated inputs, modular code, and practical security.
 
-*Always learning. Always building. Always improving.*
+Portfolio: **[dismaswetaba.github.io](https://dismaswetaba.github.io/)**
 
 ---
+
+## Featured Project: SwiftCart
+
+A modular **FastAPI + PostgreSQL** e-commerce web application built for transaction-safe buying and selling online.
+
+- Idempotency keys, cart row locking (`SELECT ... FOR UPDATE`), and atomic stock updates for safe checkout
+- Secure guest order tracking using SHA-256 hashed tokens
+- Verified-revenue safeguards and clean relational data modeling
+
+**Stack:** Python · FastAPI · PostgreSQL (Neon) · SQLAlchemy · Alembic · Pydantic · Jinja2 · Cloudinary
+
+[View on GitHub](https://github.com/dismaswetaba/)
+
+---
+
+## Selected Work
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [ZahanatiPulse](https://zahanatipulse.onrender.com) | Collaborative healthcare management web app with patient records, authentication, role-based workflows, and PostgreSQL persistence. | Python · Flask · PostgreSQL · HTML5 · CSS3 · JavaScript |
+| [E-commerce Website](https://dismaswetaba.github.io/e_commerce_website/) | Responsive practice e-commerce website with product categories, product presentation, and a WhatsApp ordering flow. | HTML5 · CSS3 · JavaScript |
+| [Shop Receipt System](https://github.com/dismaswetaba/shop-receipt-system) | Python utility that captures customer and item details, calculates totals and balance, and prints formatted receipts. | Python |
+
+---
+
+## Technical Skills
+
+- **Languages:** Python, SQL, C, HTML5, CSS3, JavaScript
+- **Backend & Data:** FastAPI, Flask, Pydantic, SQLAlchemy ORM, Alembic Migrations, PostgreSQL, Jinja2, REST APIs
+- **Security & Reliability:** CSRF tokens, login rate limiting, Argon2id password hashing, HttpOnly/SameSite sessions, SHA-256 token hashing, idempotency keys, row locking
+- **Tools:** Git & GitHub, Linux (Ubuntu CLI), VS Code, Cloudinary, Render, Neon PostgreSQL, Google Search Console
+
+---
+
+## Education
+
+**Meru University of Science and Technology** — BSc Computer Science  
+School of Computing and Informatics · Meru, Kenya · 2026 – Present
+
+---
+
+## Contact
+
+| Channel | Details |
+| --- | --- |
+| Email | [dismaswetaba76@gmail.com](mailto:dismaswetaba76@gmail.com) |
+| Phone / WhatsApp | [+254 704 993 601](https://wa.me/254704993601) |
+| GitHub | [@dismaswetaba](https://github.com/dismaswetaba) |
+| LinkedIn | [Dismas Wetaba](https://www.linkedin.com/in/dismas-wetaba-399737439) |
+| Portfolio | [dismaswetaba.github.io](https://dismaswetaba.github.io/) |
+
+Open to collaborations, freelance web and backend work, and remote engineering opportunities.
